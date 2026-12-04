@@ -1,15 +1,15 @@
-# MA3 Pro Plugins marketplace
+# MA3 Vibe for Claude
 
 The plugin marketplace for **MA3 Vibe**, which lets Claude Code work on a grandMA3 show with you. It is a beta for invited testers. After installing, the console tools and the knowledge base need a sign-in and beta access.
 
 ## Install
 
-In the Claude desktop app: **Plugins** → **Add** → **Add marketplace** → **Add from a repository**, enter `ma3-pro-plugins/marketplace` and click **Sync**. Then install **MA3 Vibe** from the plugin list.
+In the Claude desktop app: **Plugins** → **Add** → **Add marketplace** → **Add from a repository**, enter `ma3-pro-plugins/ma3-vibe-claude` and click **Sync**. Then install **MA3 Vibe** from the plugin list.
 
 In a terminal:
 
 ```text
-claude plugin marketplace add ma3-pro-plugins/marketplace
+claude plugin marketplace add ma3-pro-plugins/ma3-vibe-claude
 claude plugin install ma3-vibe@ma3-pro-plugins
 ```
 
