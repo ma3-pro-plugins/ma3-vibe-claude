@@ -15,11 +15,11 @@
       },
       "source": {
         "source": "archive",
-        "url": "https://shop.ma3-pro-plugins.com/agent-plugins/claude/0.2.4/ma3-vibe-0.2.4.zip",
-        "sha256": "6cb6bb334351d993bee446af0b5221b096d3f4dacc6269534ec620f03685d65c"
+        "url": "https://shop.ma3-pro-plugins.com/agent-plugins/claude/0.3.0/ma3-vibe-0.3.0.zip",
+        "sha256": "06a95db9d21a74a1ec58235bc43e4516a5c4052e9346e5958ee5bd860c122fb8"
       },
       "description": "Work on a grandMA3 show with Claude Code: MA3 Vibe's grandMA3 knowledge base, and your console or onPC through bridge-server on this computer.",
-      "version": "0.2.4"
+      "version": "0.3.0"
     }
   ]
 }
